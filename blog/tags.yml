@@ -29,3 +29,13 @@ refleksi:
   label: Refleksi
   permalink: /refleksi
   description: Catatan reflektif dan kritik terhadap diri sendiri
+
+road-running:
+  label: Road Running
+  permalink: /road-running
+  description: Tulisan tentang lari jalan raya
+
+keselamatan:
+  label: Keselamatan
+  permalink: /keselamatan
+  description: Tulisan tentang keselamatan, risiko, dan pencegahan kecelakaan

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" font-family="Inter">
+  <!-- Sumber untuk social-card.png. Buat ulang dengan:
+       rsvg-convert -w 1200 -h 630 social-card.svg -o social-card.png -->
+  <rect width="1200" height="630" fill="#0f172a"/>
+  <rect y="606" width="1200" height="24" fill="#ff6c52"/>
+  <text x="72" y="110" font-size="18" font-weight="700" fill="#ff6c52" letter-spacing="3">RISET SEDERHANA · TRAIL &amp; ROAD RUNNING</text>
+  <text x="68" y="192" font-size="64" font-weight="800" fill="#f8fafc" letter-spacing="-2">Mereka yang</text>
+  <text x="68" y="262" font-size="64" font-weight="800" fill="#f8fafc" letter-spacing="-2">Tidak Pulang</text>
+  <text x="68" y="332" font-size="64" font-weight="800" fill="#ff6c52" letter-spacing="-2">dari Lari</text>
+  <text x="72" y="420" font-size="25" fill="#cbd5e1">40 kematian pelari di Indonesia, 2013–2026.</text>
+  <text x="72" y="454" font-size="25" fill="#cbd5e1">Separuh di dalam event, separuh di luar.</text>
+  <text x="72" y="552" font-size="24" font-weight="600" fill="#60a5fa">asdf.rekalogika.com</text>
+  <!-- 40 titik: 20 di dalam event, 20 di luar event -->
+  <g id="titik"><circle cx="780" cy="150" r="15" fill="#60a5fa"/><circle cx="824" cy="150" r="15" fill="#60a5fa"/><circle cx="868" cy="150" r="15" fill="#60a5fa"/><circle cx="912" cy="150" r="15" fill="#60a5fa"/><circle cx="780" cy="218" r="15" fill="#60a5fa"/><circle cx="824" cy="218" r="15" fill="#60a5fa"/><circle cx="868" cy="218" r="15" fill="#60a5fa"/><circle cx="912" cy="218" r="15" fill="#60a5fa"/><circle cx="780" cy="286" r="15" fill="#60a5fa"/><circle cx="824" cy="286" r="15" fill="#60a5fa"/><circle cx="868" cy="286" r="15" fill="#60a5fa"/><circle cx="912" cy="286" r="15" fill="#60a5fa"/><circle cx="780" cy="354" r="15" fill="#60a5fa"/><circle cx="824" cy="354" r="15" fill="#60a5fa"/><circle cx="868" cy="354" r="15" fill="#60a5fa"/><circle cx="912" cy="354" r="15" fill="#60a5fa"/><circle cx="780" cy="422" r="15" fill="#60a5fa"/><circle cx="824" cy="422" r="15" fill="#60a5fa"/><circle cx="868" cy="422" r="15" fill="#60a5fa"/><circle cx="912" cy="422" r="15" fill="#60a5fa"/><circle cx="996" cy="150" r="15" fill="#ff8a4c"/><circle cx="1040" cy="150" r="15" fill="#ff8a4c"/><circle cx="1084" cy="150" r="15" fill="#ff8a4c"/><circle cx="1128" cy="150" r="15" fill="#ff8a4c"/><circle cx="996" cy="218" r="15" fill="#ff8a4c"/><circle cx="1040" cy="218" r="15" fill="#ff8a4c"/><circle cx="1084" cy="218" r="15" fill="#ff8a4c"/><circle cx="1128" cy="218" r="15" fill="#ff8a4c"/><circle cx="996" cy="286" r="15" fill="#ff8a4c"/><circle cx="1040" cy="286" r="15" fill="#ff8a4c"/><circle cx="1084" cy="286" r="15" fill="#ff8a4c"/><circle cx="1128" cy="286" r="15" fill="#ff8a4c"/><circle cx="996" cy="354" r="15" fill="#ff8a4c"/><circle cx="1040" cy="354" r="15" fill="#ff8a4c"/><circle cx="1084" cy="354" r="15" fill="#ff8a4c"/><circle cx="1128" cy="354" r="15" fill="#ff8a4c"/><circle cx="996" cy="422" r="15" fill="#ff8a4c"/><circle cx="1040" cy="422" r="15" fill="#ff8a4c"/><circle cx="1084" cy="422" r="15" fill="#ff8a4c"/><circle cx="1128" cy="422" r="15" fill="#ff8a4c"/></g>
+  <text x="764" y="500" font-size="20" font-weight="600" fill="#cbd5e1">20 di dalam event</text>
+  <text x="980" y="500" font-size="20" font-weight="600" fill="#cbd5e1">20 di luar event</text>
+</svg>
