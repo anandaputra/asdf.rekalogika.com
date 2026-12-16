@@ -174,7 +174,7 @@ Perlu saya akui, ketujuh kematian *trail* yang saya catat adalah kolaps, bukan j
 
 Lari tetap olahraga yang baik, dan angka-angka ini bukan alasan untuk berhenti. Di event, henti jantung mungkin tidak bisa dihapus, tetapi peluang selamatnya bisa dinaikkan. Di *trail*, risikonya bisa diukur dan dikelola, asalkan standar dan rutenya tidak dibuat sambil jalan. Di jalan raya, sebagian besar kematiannya semestinya tidak perlu terjadi.
 
-Data ini pasti masih berlubang. Jika Anda mengetahui kasus yang terlewat atau menemukan kekeliruan, kabari saya. [Berkas datanya (CSV) bisa diunduh](./data-kematian-pelari.csv), lengkap dengan tautan sumber.
+Data ini pasti masih berlubang. Jika Anda mengetahui kasus yang terlewat atau menemukan kekeliruan, kabari saya lewat Instagram [@wannabetrail](https://www.instagram.com/wannabetrail/). [Berkas datanya (CSV) bisa diunduh](./data-kematian-pelari.csv), lengkap dengan tautan sumber.
 
 ## Lampiran: daftar kasus
 
