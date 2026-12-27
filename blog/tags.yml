@@ -30,6 +30,11 @@ refleksi:
   permalink: /refleksi
   description: Catatan reflektif dan kritik terhadap diri sendiri
 
+ai:
+  label: AI
+  permalink: /ai
+  description: Tulisan tentang kecerdasan buatan dan pengembangan berbantuan AI
+
 road-running:
   label: Road Running
   permalink: /road-running

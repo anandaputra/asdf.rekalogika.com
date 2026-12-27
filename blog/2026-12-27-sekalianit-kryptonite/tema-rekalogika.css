@@ -1,0 +1,82 @@
+/*
+ * Branding Rekalogika (versi light) khusus untuk artikel ini.
+ * Docusaurus menggabungkan semua CSS ke satu berkas, jadi setiap aturan di sini
+ * wajib diawali html[data-brand='rekalogika']. Atribut itu dipasang di index.md.
+ * Mode gelap ikut memakai nilai light.
+ */
+html[data-brand='rekalogika'][data-theme] {
+  --ifm-color-scheme: light;
+
+  /* Coral */
+  --ifm-color-primary: #ff6347;
+  --ifm-color-primary-dark: #ff4726;
+  --ifm-color-primary-darker: #ff3a16;
+  --ifm-color-primary-darkest: #e42300;
+  --ifm-color-primary-light: #ff7f68;
+  --ifm-color-primary-lighter: #ff8c78;
+  --ifm-color-primary-lightest: #ffb6a9;
+  --ifm-link-color: #ff4726;
+  --ifm-link-hover-color: #ff3a16;
+  --ifm-menu-color-active: #ff4726;
+
+  /* Slate */
+  --ifm-color-emphasis-0: #ffffff;
+  --ifm-color-emphasis-100: #f4f7f8;
+  --ifm-color-emphasis-200: #e8eef0;
+  --ifm-color-emphasis-300: #d4dde1;
+  --ifm-color-emphasis-400: #b3c0c6;
+  --ifm-color-emphasis-500: #8a9da6;
+  --ifm-color-emphasis-600: #647c87;
+  --ifm-color-emphasis-700: #4a626d;
+  --ifm-color-emphasis-800: #364e59;
+  --ifm-color-emphasis-900: #283b44;
+  --ifm-color-emphasis-1000: #1b2930;
+  --ifm-color-content: #364e59;
+  --ifm-color-content-secondary: #4a626d;
+  --ifm-heading-color: #1b2930;
+  --ifm-background-color: #ffffff;
+  --ifm-background-surface-color: #ffffff;
+  --ifm-hover-overlay: rgb(27 41 48 / 0.05);
+  --ifm-code-background: #e8eef0;
+  --ifm-table-stripe-background: #f4f7f8;
+  --ifm-toc-border-color: #d4dde1;
+  --ifm-scrollbar-track-background-color: #f4f7f8;
+  --ifm-scrollbar-thumb-background-color: #b3c0c6;
+  --ifm-scrollbar-thumb-hover-background-color: #8a9da6;
+
+  /* Huruf */
+  --ifm-font-family-base: 'Open Sans', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --ifm-heading-font-family: 'Jaldi', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --ifm-font-family-monospace: 'JetBrains Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --ifm-heading-line-height: 1.1;
+  --ifm-h2-font-size: 2.25rem;
+  --ifm-h3-font-size: 1.75rem;
+
+  /* Kutipan */
+  --ifm-blockquote-border-left-width: 4px;
+  --ifm-blockquote-border-color: #ff6347;
+}
+
+html[data-brand='rekalogika'] .markdown code {
+  color: #e42300;
+}
+
+/* Ikon GitHub berwarna putih di mode gelap, jadi tidak terlihat di latar putih. */
+html[data-brand='rekalogika'][data-theme='dark'] [class*='githubSvg'] {
+  fill: #1b2930;
+}
+
+html[data-brand='rekalogika'] .footer--dark {
+  --ifm-footer-background-color: #283b44;
+}
+
+/* Garis pemisah: tiga piksel dari logo Rekalogika. */
+html[data-brand='rekalogika'] .markdown hr {
+  width: 12px;
+  height: 12px;
+  margin: 2.5rem auto;
+  border: 0;
+  border-radius: 30%;
+  background: #ff6347;
+  box-shadow: -20px 0 #ffb6a9, 20px 0 #ffb6a9;
+}
